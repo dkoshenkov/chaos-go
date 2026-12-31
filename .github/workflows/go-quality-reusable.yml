@@ -103,7 +103,7 @@ jobs:
           go-version-file: ${{ inputs.go-version-file }}
 
       - name: Install golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: ${{ inputs.golangci-lint-version }}
           install-only: true
